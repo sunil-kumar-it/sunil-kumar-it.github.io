@@ -91,7 +91,7 @@ p { margin: 0; }
 /* hero */
 .hero { padding-block: 84px 40px; text-align: center; }
 .hero .who { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: var(--muted); font-weight: 500; }
-@media (max-width: 480px) { .hero .who { font-size: 12.5px; gap: 8px; } }
+@media (max-width: 480px) { .hero .who { font-size: min(12.5px, 3.15vw); gap: 8px; align-items: flex-start; text-align: center; } .hero .who i { flex: none; margin-top: 5px; } .hero .who .wsep { display: none; } .hero .who .wloc { display: block; } }
 .hero .who i { width: 8px; height: 8px; border-radius: 50%; background: #30d158; box-shadow: 0 0 0 4px rgba(48,209,88,.18); }
 .hero h1 { font-size: clamp(46px, 9vw, 104px); line-height: 1.02; font-weight: 700; letter-spacing: -0.045em; margin-top: 18px; }
 .hero h1 .dim { color: var(--soft); display: block; }
@@ -418,7 +418,7 @@ footer { padding-block: 22px 40px; border-top: 1px solid var(--line); color: var
 <main id="top">
   <header class="hero">
     <div class="col">
-      <div class="who"><i aria-hidden="true"></i><span data-l="en">Network &amp; Technical Support Specialist · AI Automation · Marche, Italy</span><span data-l="it">Network &amp; Technical Support Specialist · AI Automation · Marche, Italia</span></div>
+      <div class="who"><i aria-hidden="true"></i><span data-l="en">Network &amp; Technical Support Specialist · AI Automation<span class="wsep"> · </span><span class="wloc">Marche, Italy</span></span><span data-l="it">Network &amp; Technical Support Specialist · AI Automation<span class="wsep"> · </span><span class="wloc">Marche, Italia</span></span></div>
       <h1><span data-l="en">Networks that stay up.<span class="dim">Problems solved in minutes.</span></span><span data-l="it">Reti sempre operative.<span class="dim">Guasti risolti in pochi minuti.</span></span></h1>
       <p class="lead"><span data-l="en">I track down the root cause of faults on FWA and FTTH networks, keep wireless links running efficiently and build tools that speed up my own work and my team's. <strong><span class="nw">Self-taught</span> in AI&nbsp;automation.</strong></span><span data-l="it">Individuo la causa dei problemi su reti FWA e FTTH, mantengo efficienti i collegamenti wireless e creo strumenti che velocizzano il mio lavoro e quello del team. <strong>Autodidatta nell'automazione con l'AI.</strong></span></p>
       <div class="ctas">
